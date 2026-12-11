@@ -11,7 +11,7 @@ Vue.createApp({
             const response = await fetch('/data/_list.json');
             const demonList = await response.json();
             this.demons = demonList;
-            this.message = `Загружено демонов: ${demonList.length}`;
+            this.message = `demons loaded ${demonList.length}`;
         } catch (error) {
             this.message = "error of data";
         }
